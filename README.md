@@ -22,7 +22,7 @@ bash run_tomi_gpt.sh
 bash run_bigtom_gpt.sh
 
 # GPT family / FANToM
-bash run_bigtom_gpt.sh
+bash run_fantom_gpt.sh
 
 # Llama family / ToMi
 bash run_tomi.sh
@@ -31,5 +31,5 @@ bash run_tomi.sh
 bash run_bigtom.sh
 
 # Llama family / FANToM
-bash run_bigtom.sh
+bash run_fantom.sh
 ```
