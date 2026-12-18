@@ -12,7 +12,6 @@ import argparse
 import itertools
 import wandb
 from sim_utils_bigtom import *
-from huggingface_hub import login
 
 
 DATA_DIR = '../data'
@@ -60,10 +59,6 @@ def evaluate_condition(init_belief, variable, condition, gotRight):
     print(f"METHOD: {args.method}")
     print(f"CONDITION: {init_belief} {variable}, {condition}")
     print("------------------------\n")
-
-    if 'Llama' in args.eval_model:
-        os.environ["HF_TOKEN"] = ''
-        login(os.environ["HF_TOKEN"])
 
     # Put save path
     model_id = args.eval_model.split('/')[-1]
