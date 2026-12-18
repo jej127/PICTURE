@@ -9,7 +9,6 @@ import prompts_fantom
 from sim_utils_fantom import *
 import collections
 import json
-from huggingface_hub import login
 import re
 
 
@@ -92,10 +91,6 @@ def evaluate_fantom():
     print(f"CATEGORY: {args.category}")
     print(f"N = {args.num_probs}")
     print("------------------------\n")
-
-    if 'Llama' in args.eval_model:
-        os.environ["HF_TOKEN"] = ''
-        login(os.environ["HF_TOKEN"])
 
     # Put save path
     model_id = args.eval_model.split('/')[-1]
